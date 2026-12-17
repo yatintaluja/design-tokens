@@ -1,0 +1,160 @@
+/* Components
+ *
+ * The four pieces every page in the projects actually needs: header, footer,
+ * card, button. Nothing else, deliberately. Each one is built only from tokens,
+ * so a theme switch changes it without a second set of rules.
+ */
+
+/* ---------- header ---------- */
+
+.ds-header {
+  background: var(--panel);
+  color: var(--panel-ink);
+  padding: var(--space-4) var(--space-5);
+}
+.ds-header__inner {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+.ds-header__title {
+  margin: 0;
+  color: var(--panel-ink);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+.ds-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+.ds-header a {
+  color: var(--panel-ink);
+  text-decoration: none;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.ds-header a:hover {
+  color: var(--panel-ink);
+  background: color-mix(in srgb, var(--panel-ink) 14%, transparent);
+}
+
+/* theme switch: three states, 44px tall so it clears the comfort standard */
+.ds-theme {
+  display: inline-flex;
+  border: 1px solid color-mix(in srgb, var(--panel-ink) 40%, transparent);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+.ds-theme button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--panel-ink);
+  font: inherit;
+  font-size: var(--fs-2);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  cursor: pointer;
+}
+.ds-theme button[aria-pressed="true"] {
+  background: var(--panel-ink);
+  color: var(--panel);
+  font-weight: var(--fw-semibold);
+}
+
+/* ---------- footer ---------- */
+
+.ds-footer {
+  border-top: 1px solid var(--border);
+  margin-top: var(--space-7);
+  padding: var(--space-5) var(--space-5) var(--space-6);
+  color: var(--text-muted);
+  font-size: var(--fs-2);
+}
+.ds-footer__inner {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  align-items: baseline;
+}
+.ds-footer a { color: var(--text-muted); }
+.ds-footer a:hover { color: var(--accent); }
+
+/* ---------- card ---------- */
+
+.ds-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  max-width: 100%;
+}
+.ds-card--raised {
+  background: var(--surface-raised);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--text) 8%, transparent);
+}
+.ds-card__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--fs-2);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.ds-card__value {
+  font-size: var(--fs-8);
+  line-height: var(--lh-tight);
+  font-weight: var(--fw-bold);
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+/* ---------- button ---------- */
+
+.ds-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-5);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-size: var(--fs-3);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.ds-btn:hover { background: var(--accent-hover); color: var(--accent-ink); }
+
+.ds-btn--secondary {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--border-strong);
+}
+.ds-btn--secondary:hover {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+}
+
+/* states the pages use for data, so a number can carry its own meaning */
+.ds-state { font-weight: var(--fw-semibold); }
+.ds-state--positive { color: var(--positive); }
+.ds-state--warning { color: var(--warning); }
+.ds-state--critical { color: var(--critical); }

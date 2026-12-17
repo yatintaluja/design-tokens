@@ -1,0 +1,19 @@
+/* Design system: one stylesheet to include
+ *
+ * A static page includes this single file and gets the tokens, the base styles
+ * and the four components. No build step, no bundler, no package manager.
+ *
+ *   <link rel="stylesheet" href="design-tokens/design-system.css">
+ *
+ * The theme is selected with data-theme on the html element, and with no
+ * attribute the operating system preference decides:
+ *
+ *   <html data-theme="dark">
+ *
+ * The three imports below are the whole system. Include them individually only
+ * if a page needs one layer without the others.
+ */
+
+@import url("tokens.css");
+@import url("base.css");
+@import url("components.css");
