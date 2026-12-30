@@ -1,0 +1,13 @@
+/* Operator motion. Content first, movement second. */
+:root{--motion-reveal:600ms;--motion-rise:12px}
+.reveal{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(var(--motion-rise));transition:opacity var(--motion-reveal) ease-out,transform var(--motion-reveal) ease-out}
+.js .reveal.is-visible{opacity:1;transform:none}
+.card{transition:transform 200ms ease-out,box-shadow 200ms ease-out}
+.card:hover{transform:translateY(-3px)}
+.nav a{background-image:linear-gradient(currentColor,currentColor);background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size 250ms ease-out}
+.nav a:hover,.nav a:focus-visible{background-size:100% 2px}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .reveal{opacity:1;transform:none}
+}

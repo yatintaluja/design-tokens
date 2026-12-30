@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Mess resolving into order">
+<style>.line{fill:none;stroke:#2F5D5A;stroke-width:2;stroke-linecap:round}.rule{stroke:#DDD5C7}.dot{fill:#B7791F}.clay{fill:#A44A2A}</style>
+<path class="line" d="M30 120c40-70 70 60 110-20s60 80 100 10"/>
+<path class="line" d="M240 110h90"/>
+<g class="line"><path d="M360 50h220M360 90h220M360 130h220M360 170h220"/></g>
+<g class="rule"><path d="M360 70h220M360 110h220M360 150h220M360 190h220"/></g>
+<circle class="dot" cx="330" cy="110" r="7"/><circle class="clay" cx="120" cy="70" r="5"/>
+</svg>

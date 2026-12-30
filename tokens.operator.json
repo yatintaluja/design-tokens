@@ -1,0 +1,34 @@
+{
+  "name": "operator-notebook",
+  "version": "1.0.0",
+  "date": "2026-12-30",
+  "color": {
+    "paper": "#F6F1E7",
+    "ivory": "#FFFBF2",
+    "ink": "#211D18",
+    "deepTeal": "#173F3B",
+    "teal": "#2F5D5A",
+    "sage": "#DCE8D8",
+    "marigold": "#B7791F",
+    "gold": "#E3B341",
+    "clay": "#A44A2A",
+    "rule": "#DDD5C7",
+    "muted": "#6B645A"
+  },
+  "type": {
+    "claim": "Georgia, 'Times New Roman', serif",
+    "body": "-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+  },
+  "space": {
+    "measure": "720px",
+    "sectionGap": "96px",
+    "targetMin": "44px"
+  },
+  "motion": {
+    "reveal": "600ms ease-out",
+    "rise": "12px",
+    "countUp": "900ms",
+    "reducedMotion": "respect"
+  }
+}
