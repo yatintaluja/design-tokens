@@ -31,6 +31,7 @@ Warmth without softness. Creativity without noise.
 - Privacy by construction. No family, home, health, finance, routine or geography.
 - No invented stories, quotes, scenes or metrics.
 - Accessibility is design: contrast, focus, reduced motion, 44px targets, no overflow.
+- One design, two modes, constant across every surface (31 Dec 2026): light is the original Operator Notebook, dark is its designed console alternate, Light/Dark/Auto toggle identical everywhere. Tokens in theme.css, spec in docs/theme.md. No surface invents its own palette.
 - Performance is respect: light pages, system fonts first, no trackers by default.
 - Every deploy verified live: status, content type, bytes, hash, primary action, console.
 
