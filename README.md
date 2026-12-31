@@ -206,3 +206,12 @@ Recorded here so the migration has a target rather than an opinion:
 - Six radii (2, 3, 4, 99, 1000px, 50%) collapse to two plus the pill.
 - The theme toggle at 34px and the contents links at 24 to 25px pass WCAG but
   miss the 44px comfort standard. The header component here already fixes both.
+
+## Operator Notebook theme (v1.1.0, 31 Dec 2026)
+
+`theme.css` + `docs/theme.md` + `tokens.operator.json`: the constant
+light/dark/auto system for every yatintaluja.com surface (main, labs, nifty,
+aqi, blocky, tiny-town, redesign). Light is the original warm ivory/teal/clay
+design kept intact; dark is the designed deep-teal console alternate.
+Segmented Light | Dark | Auto toggle, cookie on .yatintaluja.com +
+localStorage, no-flash inline head script, AA measured pairs in docs/theme.md.
