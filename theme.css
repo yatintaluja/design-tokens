@@ -1,0 +1,39 @@
+/* Operator Notebook theme. Constant across every surface.
+   Light is the original design, kept intact. Dark is the console alternate.
+   Choice: Light | Dark | Auto. Auto follows prefers-color-scheme.
+   Persist: cookie theme=light|dark|auto on .yatintaluja.com + localStorage "theme".
+   Set data-theme on <html> in an inline head script before CSS paints. See docs/theme.md. */
+:root{
+ color-scheme:light;
+ --bg:#F6F1E7;--bg2:#F1E9D8;--panel:#FFFBF2;--panel2:#FFFBF2;
+ --ink:#211D18;--teal:#173F3B;--muted:#5C554B;--faint:#6B645A;
+ --line:rgba(33,29,24,.18);--line2:rgba(33,29,24,.10);
+ --amber:#B7791F;--marigold:#B7791F;--clay:#A44A2A;--sage:#4E7D3A;--mint:#2F5D5A;--sky:#356D84;
+ --serif:Georgia,"Times New Roman",serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+[data-theme="dark"]{
+ color-scheme:dark;
+ --bg:#060F0E;--bg2:#0A1A17;--panel:#0C1F1B;--panel2:#10261F;
+ --ink:#F3EAD8;--teal:#35C4A8;--muted:#A9BBAE;--faint:#71857A;
+ --line:rgba(243,234,216,.14);--line2:rgba(243,234,216,.08);
+ --amber:#E8A33D;--marigold:#E8A33D;--clay:#E0683C;--sage:#8FBF7F;--mint:#35C4A8;--sky:#7FB4C7;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);
+ transition:background-color .35s ease,color .35s ease}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4px}
+[data-theme="dark"] :focus-visible{outline-color:var(--amber)}
+
+/* Segmented Light | Dark | Auto toggle, identical on every surface. */
+.theme-toggle{display:inline-flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.theme-toggle button{font-family:var(--mono);font-size:12.5px;color:var(--muted);background:transparent;
+ border:0;border-radius:999px;padding:8px 13px;min-height:38px;cursor:pointer;
+ transition:color .2s,background .2s}
+.theme-toggle button:hover{color:var(--ink)}
+.theme-toggle button[aria-pressed="true"]{background:var(--teal);color:#FFFBF2;font-weight:700}
+[data-theme="dark"] .theme-toggle button[aria-pressed="true"]{background:var(--amber);color:#1A1206}
+
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+}
