@@ -1,0 +1,150 @@
+/* Design tokens
+ *
+ * The single source of truth for colour, type, space and shape across the
+ * projects. Values are derived from the palette the AQI map already ships (warm
+ * paper ground, dark green ink, one accent), so this is the existing identity
+ * made explicit rather than a new one.
+ *
+ * This file declares custom properties only. It draws nothing on its own.
+ * Include design-system.css to get the tokens plus the base styles and the four
+ * components.
+ *
+ * Rules the set follows:
+ *   - One accent. Deep and confident, not a palette of five.
+ *   - The ground stays quiet so the accent and the data colours carry the weight.
+ *   - Every text-on-background pair meets WCAG 2.2 AA (4.5:1 body, 3:1 large
+ *     text and non-text UI). Measured ratios are in README.md.
+ *   - Sizes are rem so a reader's own font size still scales the page.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ---- colour: ground ---- */
+  --bg: #f1ebdd;              /* page ground, warm paper */
+  --surface: #fffaf0;         /* cards and panels that sit on the ground */
+  --surface-raised: #fffdf6;  /* a card on a card: dialogs, popovers, sticky bars */
+
+  /* ---- colour: text ---- */
+  --text: #222a22;            /* body text */
+  --text-muted: #4f5c4f;      /* secondary text, captions, metadata */
+  --heading: #193b2e;         /* headings: the deepest green in the palette */
+
+  /* ---- colour: line and edge ---- */
+  --border: #cfc5ad;
+  --border-strong: #8b795c;
+
+  /* ---- colour: the one accent ---- */
+  --accent: #193b2e;
+  --accent-hover: #26523d;
+  --accent-ink: #fff9e9;      /* text and icons placed on the accent */
+
+  /* the header panel: the same deep green in light, a quieter one in dark so the
+     top of a dark page does not turn into a bright band */
+  --panel: #193b2e;
+  --panel-ink: #fff9e9;
+
+  /* ---- colour: semantic states ---- */
+  --positive: #2f6b46;
+  --warning: #7a5a12;
+  --critical: #8f3220;
+
+  /* focus ring: a visible focus state is a requirement, so it is a token */
+  --focus-ring: #26523d;
+
+  /* ---- type: eight steps, whole pixels at the 16px default ---- */
+  --fs-1: .75rem;    /* 12px  micro labels, chart ticks */
+  --fs-2: .875rem;   /* 14px  metadata, captions, table notes */
+  --fs-3: 1rem;      /* 16px  body */
+  --fs-4: 1.125rem;  /* 18px  lead paragraph, card values */
+  --fs-5: 1.25rem;   /* 20px  small heading */
+  --fs-6: 1.5rem;    /* 24px  section heading */
+  --fs-7: 2rem;      /* 32px  page heading */
+  --fs-8: 2.5rem;    /* 40px  display number, hero */
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-body: 1.6;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* ---- space: a 4px base, eight steps ---- */
+  --space-1: .25rem;  /*  4px */
+  --space-2: .5rem;   /*  8px */
+  --space-3: .75rem;  /* 12px */
+  --space-4: 1rem;    /* 16px */
+  --space-5: 1.5rem;  /* 24px */
+  --space-6: 2rem;    /* 32px */
+  --space-7: 3rem;    /* 48px */
+  --space-8: 4rem;    /* 64px */
+
+  /* ---- shape: two radii, plus the pill used by buttons and chips ---- */
+  --radius-sm: 3px;
+  --radius-md: 10px;
+  --radius-pill: 1000px;
+
+  /* ---- measure and width ---- */
+  --measure: 68ch;    /* the longest comfortable line of prose */
+  --wrap: 72rem;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #12160f;
+  --surface: #1b2119;
+  --surface-raised: #232b20;
+
+  --text: #e9e3d3;
+  --text-muted: #a6b09d;
+  --heading: #dbe8d4;
+
+  --border: #3a4433;
+  --border-strong: #6d7a63;
+
+  --accent: #a9c9a1;
+  --accent-hover: #cfe3c6;
+  --accent-ink: #14200f;
+
+  --panel: #1c2b21;
+  --panel-ink: #eae4d4;
+
+  --positive: #8ed3a6;
+  --warning: #e2bd68;
+  --critical: #ff9c85;
+
+  --focus-ring: #cfe3c6;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --bg: #12160f;
+    --surface: #1b2119;
+    --surface-raised: #232b20;
+
+    --text: #e9e3d3;
+    --text-muted: #a6b09d;
+    --heading: #dbe8d4;
+
+    --border: #3a4433;
+    --border-strong: #6d7a63;
+
+    --accent: #a9c9a1;
+    --accent-hover: #cfe3c6;
+    --accent-ink: #14200f;
+
+    --positive: #8ed3a6;
+    --warning: #e2bd68;
+    --critical: #ff9c85;
+
+    --focus-ring: #cfe3c6;
+  }
+}

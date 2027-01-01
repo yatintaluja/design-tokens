@@ -1,4 +1,5 @@
-/* Operator Notebook theme. Constant across every surface.
+/* Operator Notebook theme v1.2.0 (1 Jan 2027). The only token source in
+   this repo. Constant across every surface.
    Light is the original design, kept intact. Dark is the console alternate.
    Choice: Light | Dark | Auto. Auto follows prefers-color-scheme.
    Persist: cookie theme=light|dark|auto on .yatintaluja.com + localStorage "theme".
