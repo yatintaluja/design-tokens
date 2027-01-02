@@ -8,8 +8,9 @@ Date: 31 December 2026. Constant across every surface. One design, two modes.
   deep teal ink, clay labels, marigold and sage, serif display, notebook feel.
 - Dark is the operator console alternate: same type roles, same accent jobs,
   dark teal ground. It never replaces the original design, it sits beside it.
-- No surface invents its own palette. Semantic tokens live in
-  `tokens.operator.json` under `theme`, CSS in `theme.css`.
+- No surface invents its own palette. `theme.css` is the only source (v1.2.0, 1 January 2027).
+  `design-system.css` loads `theme.css` and nothing else. The earlier
+  files are kept unloaded under `archive/`; see `archive/README.md`.
 
 ## Choice and persistence
 
